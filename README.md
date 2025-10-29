@@ -15,9 +15,10 @@
 - Jika variabel di `.env` berubah, maka pastikan `nodejs` pada web hosting direstart
 - Pastikan di-*run* di lingkungan *development* atau *testing*, jangan sesekali di *production*, rawan *hacked*
 - Setelah sudah digunakan, pastikan agar segera di-*remove/prune/hide* dari *stack/framework* tempat *deployment*, beserta *routes*-nya yang terkait
-- Done, salam sukses!!! kunjungi dan *follow* saya di [sini](https://github.com/red-ruby-quay) atau [ini](https://git.bps.go.id/yosral) jika ingin berkenalan dan atau konsultasi lebih lanjut
+- Done, salam sukses!!! kunjungi dan *follow* saya di [sini](https://github.com/red-ruby-quay) atau [ini](https://git.bps.go.id/yosral) jika ingin berkenalan dan atau konsultasi lebih lanjut 🍺🍺🍺
 - Preview:
 
 ![Failed Connection](miscellaneous/failed_connection.png)
+
 
 ![Success Connection](miscellaneous/success_connection.png)
